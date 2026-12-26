@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marsa | Charcoal grill by the water</title>
+  <meta name="description" content="Sample restaurant website: menu, opening hours and table booking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="sample-note">Sample website. Marsa is an invented restaurant.</p>
+
+  <!-- 1. HEADER: name and links -->
+  <header class="top">
+    <a class="logo" href="#home">Marsa</a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#visit">Hours</a>
+      <a class="button small" href="#book">Book a table</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO: the first thing visitors see -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Dinner over charcoal, right on the water.</h1>
+        <p>Skewers, fish and vegetables from the grill, served on an open terrace from five o'clock.</p>
+        <div class="actions">
+          <a class="button" href="#book">Book a table</a>
+          <a class="text-link" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1400&h=1100&fit=crop&q=75&auto=format" width="1400" height="1100" alt="Restaurant terrace with blue chairs beside the water at dusk" fetchpriority="high">
+    </section>
+
+    <!-- 3. MENU: one large dish, then a grid -->
+    <section class="menu" id="menu">
+      <h2>The menu</h2>
+      <article class="feature">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&h=900&fit=crop&q=75&auto=format" width="1200" height="900" alt="Mixed grill of skewers and wings with potatoes, aubergine and two sauces" loading="lazy">
+        <div>
+          <h3>Marsa mixed grill</h3>
+          <p>Chicken and beef skewers, wings, charred aubergine and potatoes, with a red and a white sauce. Made for two people to share.</p>
+          <p class="price big">$38</p>
+        </div>
+      </article>
+      <ul class="dishes">
+        <li class="dish">
+          <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=640&h=480&fit=crop&q=75&auto=format" width="640" height="480" alt="Salmon fillet on greens with a wedge of lime" loading="lazy">
+          <div class="dish-line"><h3>Salmon on greens</h3><span class="price">$21</span></div>
+          <p>Seared fillet, wilted greens, lime</p>
+        </li>
+        <li class="dish">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=640&h=480&fit=crop&q=75&auto=format" width="640" height="480" alt="Sliced grilled steak beside a pile of fries" loading="lazy">
+          <div class="dish-line"><h3>Sliced steak and fries</h3><span class="price">$24</span></div>
+          <p>Grilled beef, thyme, hand-cut fries</p>
+        </li>
+        <li class="dish">
+          <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=640&h=480&fit=crop&q=75&auto=format" width="640" height="480" alt="Browned meatballs on green leaves" loading="lazy">
+          <div class="dish-line"><h3>Charred meatballs</h3><span class="price">$14</span></div>
+          <p>Beef, sesame, rocket leaves</p>
+        </li>
+        <li class="dish">
+          <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=640&h=480&fit=crop&q=75&auto=format" width="640" height="480" alt="Vegetable stew in a patterned bowl" loading="lazy">
+          <div class="dish-line"><h3>Slow-cooked vegetables</h3><span class="price">$13</span></div>
+          <p>Carrot, courgette, warm spices</p>
+        </li>
+        <li class="dish">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=640&h=480&fit=crop&q=75&auto=format" width="640" height="480" alt="Salad with carrot, red onion and walnuts in a dark bowl" loading="lazy">
+          <div class="dish-line"><h3>Garden salad</h3><span class="price">$11</span></div>
+          <p>Carrot, red onion, walnuts, white cheese</p>
+        </li>
+        <li class="dish">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=640&h=480&fit=crop&q=75&auto=format" width="640" height="480" alt="Glass jars of set cream topped with strawberries" loading="lazy">
+          <div class="dish-line"><h3>Strawberry cream pots</h3><span class="price">$8</span></div>
+          <p>Set cream, fresh strawberries</p>
+        </li>
+      </ul>
+      <p class="allergy">Allergies? Add a note to your booking and the kitchen will plan for it.</p>
+    </section>
+
+    <!-- 4. BOOKING: form and hours. The logic is in script.js -->
+    <section class="book" id="book">
+      <div class="book-intro">
+        <h2>Book a table</h2>
+        <p>Choose a day and we'll show the times we're open. For more than eight guests, make two bookings and add a note.</p>
+        <div id="visit">
+          <h3>Opening hours</h3>
+          <dl>
+            <div><dt>Monday</dt><dd>Closed</dd></div>
+            <div><dt>Tuesday to Thursday</dt><dd>17:00 to 22:00</dd></div>
+            <div><dt>Friday and Saturday</dt><dd>17:00 to 23:30</dd></div>
+            <div><dt>Sunday</dt><dd>17:00 to 22:00</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <form id="booking-form" novalidate>
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required aria-describedby="date-error">
+          <p class="error" id="date-error"></p>
+        </div>
+        <div class="field">
+          <label for="time">Time</label>
+          <select id="time" name="time" required disabled aria-describedby="time-error">
+            <option value="">Choose a date first</option>
+          </select>
+          <p class="error" id="time-error"></p>
+        </div>
+        <div class="field">
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests">
+            <option>1</option><option selected>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+          <p class="error" id="name-error"></p>
+        </div>
+        <div class="field wide">
+          <label for="note">Note or allergies (optional)</label>
+          <textarea id="note" name="note" rows="2"></textarea>
+        </div>
+        <button class="button wide" type="submit">Book this table</button>
+      </form>
+
+      <div class="done" id="done" tabindex="-1" hidden>
+        <h3 id="done-title"></h3>
+        <p id="done-text"></p>
+        <p>This is a sample website, so nothing was sent.</p>
+        <button class="button" type="button" id="again">Make another booking</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="logo">Marsa</p>
+    <p>Sample website by Mahmoud Mostafa. Photos from Unsplash.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
